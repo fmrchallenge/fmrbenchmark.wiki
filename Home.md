@@ -1,0 +1,1 @@
+The ambition of this wiki is to collect drafts, notes, and other materials that are not sufficiently advanced or are not yet appropriate for inclusion in the repository. Generally, anything here should eventually progress to a stage where it can be moved into the repository or otherwise be removed from this wiki.
