@@ -1,6 +1,6 @@
 ## Actively supported
 
-### Ubuntu 14.04, ROS Indigo, 
+### Ubuntu 14.04, ROS Indigo
 
 Ubuntu 14.04
 Linux x86_64
