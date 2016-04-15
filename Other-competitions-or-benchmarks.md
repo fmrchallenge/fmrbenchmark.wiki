@@ -19,6 +19,8 @@ past and current competitions.
     * http://simspark.sourceforge.net/wiki/index.php/Main_Page
     * http://sourceforge.net/projects/simspark/
 
+* F1/10 Autonomous Racing Competition, http://f1tenth.org
+
 ### Verification
 
 * [SAT competition](http://www.satcompetition.org/)
